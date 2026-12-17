@@ -1,0 +1,13 @@
+Tập kiểm chứng ngoài: hoi_thoai.jsonl — 30 đoạn, 111 lượt khách được chấm
+Nhãn: {'find_hotel': 21, 'book_hotel': 17, 'NONE': 16, 'find_restaurant': 15, 'book_restaurant': 14, 'find_train': 14, 'book_train': 14}
+Nhóm: {'co_nhac_domain': 38, 'can_ngu_canh': 57, 'NONE': 16}
+
+Mô hình           Accuracy  co_nhac_domain    can_ngu_canh            NONE  nhầm domain  tìm↔đặt
+A (TF-IDF+LR)        48.6%           71.1%           24.6%           81.2%           35       17
+B (k=0)              58.6%           86.8%           29.8%           93.8%           34       11
+C (k=1)              62.2%           81.6%           45.6%           75.0%           24       12
+C (k=2)              73.9%           78.9%           66.7%           87.5%           17        8
+C (k=3)              70.3%           81.6%           61.4%           75.0%           21        7
+C (k=toàn bộ)        71.2%           76.3%           64.9%           81.2%           12       16
+
+Lưu ý: chỉ 111 lượt, sai số rất lớn — chỉ dùng để xem xu hướng và kiểu lỗi.
